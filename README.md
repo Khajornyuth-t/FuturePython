@@ -8,8 +8,8 @@
     * Get their weight in kg
     * Calculate their BMI using this following formula
 ``` bash
-    (weight (kg)/height (cm)/height (cm))* 10,000
+    (weight (kg) / height (cm) / height (cm))* 10,000
 ```
-    * Display their name and their BMI in same line
+### Display their name and their BMI in the same line
 
 ---
